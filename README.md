@@ -153,6 +153,7 @@ of the systems-engineering story:
 - Overall success rate: 76.0%
 
 - Success rate by distractor count:
+
 | n_distractor_tools| Success |
 | :---: | :---: |
 |0   |  0.545|
@@ -162,6 +163,7 @@ of the systems-engineering story:
 
 
 - Success rate by ambiguity:
+
 | Ambiguous | Success |
 | :---: | :---: |
 | False |   0.970|
@@ -176,6 +178,7 @@ of the systems-engineering story:
   mean parse errors per run: 0.04
 
 - Status breakdown:
+
 |Status| Score|
 | :---: | :---: |
 |success|               39|
